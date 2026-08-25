@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniStudy - 맞춤형 학습법 추천</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 첫 화면 -->
+        <div id="start-screen" class="screen">
+            <h1>UniStudy</h1>
+            <p>학습 서비스처럼, 나에게 맞는 공부법은 따로 있을까요?</p>
+            <button onclick="startTest()">검사 시작</button>
+        </div>
+
+        <!-- 검사 화면 -->
+        <div id="test-screen" class="screen" style="display:none;">
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div id="question-container">
+                <!-- 질문이 여기에 동적으로 추가됨 -->
+            </div>
+            <button onclick="prevQuestion()" id="prev-btn">이전</button>
+        </div>
+
+        <!-- 결과 화면 -->
+        <div id="result-screen" class="screen" style="display:none;">
+            <h2>분석 결과</h2>
+            <div id="result-content"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

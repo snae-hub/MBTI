@@ -1,0 +1,51 @@
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: #fdfbff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#app {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(128, 0, 128, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    border: 1px solid #e0d8f0;
+}
+
+h1 { color: #6a1b9a; }
+
+button {
+    background-color: #6a1b9a;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #4a148c; }
+
+.progress-container {
+    height: 10px;
+    background: #eee;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+#progress-bar {
+    height: 100%;
+    background: #6a1b9a;
+    width: 0%;
+    transition: width 0.3s;
+}
